@@ -68,5 +68,28 @@ Machine learning can help automatically detect suspicious domain patterns to sup
 
 ```bash
 python -m venv venv
-source venv/bin/activate   # macOS/Linux```
+source venv/bin/activate   # macOS/Linux
+```
+
+'''bash
+pip install pandas scikit-learn joblib fastapi uvicorn
+'''
+
+### Train the Model
+#### Open and run the notebook:
+- EmailDomainFraudDetection.ipynb
+
+#### Make sure it generates the following files:
+-   artifacts/model.joblib
+-   artifacts/model_metrics.json
+#### If artifacts/model.joblib does not exist, the API will fail to start.
+
+## Run the App (UI + API)
+```bash
+uvicorn src.api:app --reload
+```
+
+### Open your browser:
+```text
+ http://127.0.0.1:8000```
 

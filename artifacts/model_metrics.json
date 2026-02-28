@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-02-28T17:29:42.117697+00:00",
+  "dataset": {
+    "train_size": 42247,
+    "val_size": 10562
+  },
+  "metrics": {
+    "accuracy": 0.9999053209619391,
+    "precision": 0.9997486805730083,
+    "recall": 1.0,
+    "f1": 0.9998743244941561,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0
+  },
+  "confusion_matrix": [
+    [
+      6583,
+      1
+    ],
+    [
+      0,
+      3978
+    ]
+  ],
+  "interpretation": "Accuracy gives overall correctness, while precision/recall/F1 reflect fraud-detection tradeoffs. If recall is low, the model is missing fraud cases (FN). If precision is low, it flags too many normal domains as fraud (FP). ROC-AUC/PR-AUC (when available) summarize ranking performance across thresholds."
+}
